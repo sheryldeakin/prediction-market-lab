@@ -161,12 +161,12 @@ Holdout (September 2026): 2026-09-01 to 2026-09-30.
 | 0 | forest | 2,880 | 50.94% |
 | 3 | xgb-all | 2,880 | 66.67% |
 
-Forward log (from October 2026): 2026-10-01 to 2026-12-14.
+Forward log (from October 2026): 2026-10-01 to 2026-12-15.
 
 | minute | model | windows | accuracy |
 |---|---|---|---|
-| 0 | forest | 7,200 | 51.69% |
-| 3 | xgb-all | 7,200 | 65.19% |
+| 0 | forest | 7,296 | 51.62% |
+| 3 | xgb-all | 7,296 | 65.24% |
 
 <!-- forward:end -->
 
